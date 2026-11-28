@@ -71,6 +71,7 @@ The app does not send data to Awesonix or to any other party. The exceptions are
 - When you tap a web link in a message, note or contact, the phone opens it in your browser or another app. That site then sees your request.
 - When you tap an address or a place, the phone shows a list of map apps. You pick one. If the list is not available, the app opens OpenStreetMap in your browser. The address goes in the web address.
 - When you tap a phone number, the phone opens its dialler.
+- Settings has an optional "Support Awesonix" link. When you tap it, the phone opens Ko-fi in your browser. The app sends nothing to Ko-fi, and Ko-fi has its own terms.
 
 ## 7. What the server operator can see
 
